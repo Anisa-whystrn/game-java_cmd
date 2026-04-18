@@ -37,4 +37,12 @@ public class PetaGame {
                 if (t == TipeTile.DIAMOND) return true;
         return false;
     }
+
+    public int count(TipeTile tile) {
+        int count = 0;
+        for (var row : grid)
+            for (var t : row)
+                if (t == tile) count++;
+        return count;
+    }
 }

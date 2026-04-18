@@ -5,7 +5,6 @@ import peta.*;
 import layanan.*;
 import ui.Renderer;
 import util.Input;
-import java.util.Scanner;
 
 import java.util.*;
 
@@ -20,11 +19,12 @@ public class MesinGame {
     private int level = 1;
     
     public MesinGame() {
-            Scanner sc = new Scanner(System.in);
-            System.out.print("Masukkan nama pemain: ");
-            String nama = sc.nextLine();
+        Scanner input = new Scanner(System.in);
 
-            pemain.setNama(nama); // 🔥 set nama player
+        System.out.print("Masukkan nama pemain: ");
+        String nama = input.nextLine();
+
+        pemain.setNama(nama);
 
         startLevel();
     }

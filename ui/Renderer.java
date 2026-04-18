@@ -14,6 +14,10 @@ public class Renderer {
                            " | SKOR: " + p.getSkor());
 
         System.out.println("===================================");
+        System.out.println("Nama Pemain: " + p.getNama());
+        System.out.println("P: Pemain, M: Musuh, O: Batu, D: Diamond, H: Nyawa, #: pagar, *: tanah" );
+        System.out.println("SISA DIAMOND: " + map.count(TipeTile.DIAMOND));
+        System.out.println("===================================");
 
         for (int y = 0; y < map.getHeight(); y++) {
             for (int x = 0; x < map.getWidth(); x++) {
